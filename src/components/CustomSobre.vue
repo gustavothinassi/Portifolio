@@ -13,16 +13,14 @@
         <h2 class="text-2xl md:text-3xl font-bold text-white">Gustavo Thinassi</h2>
       </div>
         <p class="font-base text-white md:text-xl mt-6 max-[768px]:text-justify">
-          Sou formado em Ciência da Computação e focado em programação web.
+          Sou formado em Ciência da Computação e Pós-Graduação em Engenharia de Software em IA Aplicada
         </p>
-        <p class="font-base text-white md:text-xl max-[768px]:text-justify">
-          Estou sempre dedicando meu tempo em aprender novas tecnologias e novos conhecimentos na minha vida profissional.
+        <p class="mt-3 font-base text-white md:text-xl max-[768px]:text-justify">
+         Com mais de 10 anos de experiência, focado na resolução de problemas e atuação em projetos complexos
+         aplico soluções de ponta a ponta, do front-end ao back-end, com padrões de projeto e boas práticas de programação para entregar sistemas de qualidade e de fácil manutenção.
         </p>
-        <p class="font-base text-white md:text-xl mt-6 max-[768px]:text-justify">
-          Atualmente estou trabalhando como freelancere e procurando oportunidades de trabalho na area.
-        </p>
-        <p class="font-base text-white md:text-xl max-[768px]:text-justify">
-          Minhas linguagens de programação favoritas são VueJS, TailwindCSS e JavaScript
+        <p class="mt-3 font-base text-white md:text-xl max-[768px]:text-justify">
+          Minhas linguagens de programação favoritas são VueJS, TailwindCSS, JavaScript e Goolang
         </p>
 
     </div>
